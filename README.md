@@ -63,3 +63,40 @@ https://hoonkj.github.io/seller-profit-tools/
 - GitHub: hoonkj
 - 프로젝트: 마진노트
 - 버전: v1.0
+---
+
+## Margin Note – English Version
+
+Margin Note is a free browser-based profit
+and margin calculator for online sellers.
+
+### Try It Online
+
+[Launch Margin Note](https://hoonkj.github.io/seller-profit-tools/en.html)
+
+### Key Features
+
+- Product profit and margin calculation
+- Marketplace and payment fee calculation
+- Monthly revenue, costs and profit estimation
+- Break-even price and sales volume
+- Shipping, packaging and advertising costs
+- Support for 8 currencies
+- Product management and local storage
+- CSV export
+- Mobile-friendly interface
+- English and Korean language support
+
+### Supported Currencies
+
+USD, EUR, GBP, CAD, AUD, JPY, KRW, INR
+
+### Privacy
+
+Product data is calculated and stored locally
+in your browser. Optional usage analytics
+require user consent.
+
+### Pricing
+
+Free to use. No registration required.
