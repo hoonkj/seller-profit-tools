@@ -5,9 +5,15 @@
 <title>마진노트 | 온라인 쇼핑몰 순이익 계산기</title>
 <style>
 :root{--bg:#f4f6f8;--ink:#192a34;--muted:#63727b;--line:#dce4e5;--green:#126f60;--green-bg:#e5f4ed;--red:#b43238;--navy:#133b39}*{box-sizing:border-box}body{margin:0;font:15px/1.65 system-ui,-apple-system,"Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg)}header{background:var(--navy);color:white;padding:25px 5% 30px}header>div{max-width:1260px;margin:auto}.brand{font-weight:850;font-size:19px;color:#b9e6d3}h1{font-size:clamp(25px,4vw,38px);letter-spacing:-1.6px;line-height:1.25;margin:10px 0}header p{color:#d0e5e0;margin:0}main{max-width:1260px;margin:24px auto;padding:0 20px}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 3px 14px #17332b08}h2{font-size:19px;letter-spacing:-.5px;margin:0 0 14px}h3{font-size:15px;margin:18px 0 6px;color:var(--green)}label{display:block;font-weight:650;margin:7px 0 4px;font-size:13px}input,button{font:inherit}input[type=text],input[type=number]{width:100%;min-width:0;padding:9px 10px;border:1px solid #b8c9c8;border-radius:8px;background:white;color:var(--ink)}input:focus,button:focus-visible{outline:3px solid #a1d8c5;outline-offset:1px}input[type=checkbox]{accent-color:var(--green);width:16px;height:16px;vertical-align:middle}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.hint{color:var(--muted);font-size:12px;margin:4px 0 8px}.actions{display:flex;gap:8px;margin-top:15px;flex-wrap:wrap}button{border:1px solid #c9d8d5;background:#fff;border-radius:9px;padding:9px 13px;cursor:pointer;line-height:1.45;font-weight:700;color:var(--ink)}button.primary{background:var(--green);color:white;border-color:var(--green)}button:hover{filter:brightness(.95)}button:disabled{opacity:.5;cursor:not-allowed}.actions button{flex:1}.result{background:#eaf5f0;border:1px solid #bcdccf;border-radius:12px;padding:16px}.result.negative{background:#fff0f0;border-color:#efc5c5}.result span{font-size:13px;color:var(--muted)}.result strong{display:block;color:var(--green);font-size:clamp(27px,4vw,37px);letter-spacing:-1px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.result.negative strong{color:var(--red)}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}.metric{background:#f6f8f8;border-radius:9px;padding:12px;min-width:0}.metric span{font-size:12px;color:var(--muted);display:block}.metric strong{font-size:20px;display:block;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.neg{color:var(--red)}.pos{color:var(--green)}.detail{margin-top:15px}.rowline{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid #e7ecec;font-size:14px}.rowline span:last-child{font-variant-numeric:tabular-nums;font-weight:650;text-align:right;overflow-wrap:anywhere}.bar{display:flex;border-radius:7px;overflow:hidden;height:16px;background:#edf0f0;margin:12px 0}.bar>div{min-width:0}.legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:12px;color:var(--muted)}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px}.callout{padding:12px;border-radius:9px;background:#f0f5f8;font-size:13px;color:#345160;margin-top:15px}.section{margin-top:18px}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:780px;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:right}th{color:var(--muted);font-size:12px;background:#f6f8f8;white-space:nowrap}td:first-child,th:first-child{text-align:left}td:first-child{word-break:break-word;max-width:200px}td button{margin-left:4px;font-size:12px;padding:5px 8px}.status{min-height:25px;font-size:13px;color:var(--green);margin-top:8px}.err{color:var(--red)}.summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.empty{padding:20px;text-align:center;color:var(--muted)}footer{color:var(--muted);font-size:12px;padding:20px 0;text-align:center}@media(max-width:800px){.layout{grid-template-columns:1fr}.panel{padding:16px}main{padding:0 12px}.summary{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}}@media(max-width:360px){.pair,.metrics{grid-template-columns:1fr}}
+.analytics-banner{max-width:1120px;margin:12px auto 18px;padding:14px 16px;background:#fff;border:1px solid #bdcddd;border-radius:12px;color:var(--ink);font-size:13px}.analytics-banner p{margin:3px 0 10px}.analytics-banner[hidden]{display:none}.analytics-banner .consent-actions{display:flex;gap:8px;flex-wrap:wrap}.privacy-link{background:none;border:none;color:#185eaa;text-decoration:underline;font-size:13px;padding:2px 7px;font-weight:600}
+
 </style></head>
 <body><header><div><div class="brand">마진노트</div><h1>온라인 쇼핑몰 순이익 분석기</h1><p>상품별 판매 마진과 월 예상 이익을 계산하고, 손익분기 판매가를 확인하세요.</p></div></header>
-<main>
+<main><section id="analyticsBanner" class="analytics-banner" hidden aria-labelledby="analyticsTitle">
+<strong id="analyticsTitle">선택적 방문자 분석</strong>
+<p>동의하시면 Google Analytics가 방문·이용 통계(접속 정보, 손익 분석 이용, 상품 저장, CSV 다운로드 요청)를 분석하기 위해 쿠키 및 유사 기술을 사용할 수 있습니다. 상품명, 매출액, 원가 등 입력한 상품 및 손익 정보는 분석 이벤트로 전송하지 않습니다. 거부해도 모든 편집 기능을 이용할 수 있습니다. 선택은 페이지 하단의 방문자 분석 설정에서 변경할 수 있습니다. <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></p>
+<div class="consent-actions"><button id="analyticsAccept" type="button" class="primary">분석 허용</button><button id="analyticsReject" type="button">분석 거부</button></div>
+</section>
 <div class="layout">
 <section class="panel"><h2>상품 및 비용 입력</h2>
 <form id="form">
@@ -41,9 +47,40 @@
 <div class="tablewrap"><table><thead><tr><th>상품명</th><th>판매가</th><th>월 판매량</th><th>월 매출</th><th>상품당 이익</th><th>월 이익</th><th>편집</th></tr></thead><tbody id="rows"></tbody></table></div>
 <p class="hint">저장 시 현재 브라우저에만 데이터가 보관됩니다. 브라우저 데이터 삭제 등에 대비해 CSV 파일로 별도 보관할 수 있습니다. CSV에는 계산 결과와 입력 조건이 포함됩니다.</p>
 </section>
-<footer>마진노트 v1.0 · 무료 체험판 · 서버 전송 없이 브라우저에서 계산</footer></main>
+<footer>마진노트 v1.1 · 무료 체험판 · 상품 데이터는 브라우저에서 계산·저장 <button type="button" id="analyticsSettings" class="privacy-link">방문자 분석 설정</button></footer></main>
 <script>
 'use strict';
+const GA_ID='G-MQ1BP4K7C1', CONSENT_KEY='margin_note_analytics_consent_v1';
+let analyticsAllowed=false,analyticsLoaded=false;
+function storedConsent(){try{return localStorage.getItem(CONSENT_KEY)}catch{return null}}
+function saveConsent(v){try{localStorage.setItem(CONSENT_KEY,v)}catch{}}
+function startAnalytics(){
+  if(!analyticsAllowed || analyticsLoaded || location.protocol!=='https:')return;
+  analyticsLoaded=true;
+  window['ga-disable-'+GA_ID]=false;
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){window.dataLayer.push(arguments)};
+  window.gtag('js',new Date());
+  window.gtag('set','cookie_prefix','marginnote');
+  window.gtag('set','cookie_path','/seller-profit-tools/');
+  window.gtag('config',GA_ID,{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname,page_referrer:safeReferrer()});
+  const tag=document.createElement('script');tag.async=true;tag.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.append(tag);
+}
+function safeReferrer(){try{return document.referrer?new URL(document.referrer).origin+'/':''}catch{return ''}}
+function track(name,params={}){try{if(analyticsAllowed&&analyticsLoaded&&typeof window.gtag==='function')window.gtag('event',name,{...params,send_to:GA_ID});}catch{} }
+function clearAnalyticsCookies(){for(const item of document.cookie.split(';')){const key=item.trim().split('=')[0];if(/^marginnote(?:_|$)/.test(key)){for(const path of ['/',location.pathname.replace(/[^/]*$/,'')]){document.cookie=key+'=; Max-Age=0; path='+path;document.cookie=key+'=; Max-Age=0; path='+path+'; domain='+location.hostname;}}}}
+function chooseAnalytics(allowed){analyticsAllowed=allowed;saveConsent(allowed?'yes':'no');window['ga-disable-'+GA_ID]=!allowed;if(allowed)startAnalytics();else clearAnalyticsCookies();document.getElementById('analyticsBanner').hidden=true;}
+function initAnalytics(){
+  const consent=storedConsent();
+  document.getElementById('analyticsAccept').onclick=()=>chooseAnalytics(true);
+  document.getElementById('analyticsReject').onclick=()=>chooseAnalytics(false);
+  document.getElementById('analyticsSettings').onclick=()=>{const b=document.getElementById('analyticsBanner');b.hidden=false;b.scrollIntoView({block:'start'});document.getElementById('analyticsAccept').focus();};
+  if(consent==='yes')chooseAnalytics(true);
+  else if(consent==='no')chooseAnalytics(false);
+  else {window['ga-disable-'+GA_ID]=true;document.getElementById('analyticsBanner').hidden=false;}
+}
+initAnalytics();
+
 const $=id=>document.getElementById(id),KEY='margin_note_products_v1',fields=['price','discount','shippingIncome','units','feeRate','paymentRate','cost','shipCost','pack','ads','other','fixed'];
 const defaults={product:'예시 상품',price:29900,discount:1000,shippingIncome:0,units:100,feeRate:6,paymentRate:0,feeShipping:false,cost:12000,shipCost:3000,pack:500,ads:1500,other:300,fixed:50000};
 const won=n=>Number.isFinite(n)?Math.round(n).toLocaleString('ko-KR')+'원':'계산 불가',pct=n=>Number.isFinite(n)?n.toFixed(1)+'%':'—',num=n=>n.toLocaleString('ko-KR');
@@ -71,11 +108,15 @@ function persist(){try{localStorage.setItem(KEY,JSON.stringify(products));return
 function drawList(){const body=$('rows');body.replaceChildren();let revenue=0,cost=0,profit=0;for(const x of products){const r=calculate(x);revenue+=r.monthRevenue;cost+=r.monthCost;profit+=r.monthProfit;const tr=document.createElement('tr');[x.product,won(x.price),num(x.units),won(r.monthRevenue),won(r.profit),won(r.monthProfit)].forEach((v,i)=>{const td=document.createElement('td');td.textContent=v;if(i===4||i===5)tone(td,i===4?r.profit:r.monthProfit);tr.append(td)});const td=document.createElement('td');for(const [label,fn] of [['수정',()=>{editing=x.id;fill(x);text('save','수정 내용 저장');$('form').scrollIntoView({block:'start',behavior:'smooth'});text('formStatus','상품 수정 중입니다.')}],['삭제',()=>{if(!confirm('이 상품을 삭제하시겠습니까?'))return;products=products.filter(y=>y.id!==x.id);if(editing===x.id)reset();const saved=persist();drawList();text('listStatus',saved?'상품이 삭제되었습니다.':'브라우저 저장 실패: 새로고침 후 복원될 수 있습니다.')} ]]){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=fn;td.append(b)}tr.append(td);body.append(tr)}
  if(!products.length){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=7;td.className='empty';td.textContent='아직 저장된 상품이 없습니다.';tr.append(td);body.append(tr)}text('sumRevenue',won(revenue));text('sumCost',won(cost));text('sumProfit',won(profit));tone($('sumProfit'),profit);$('export').disabled=!products.length;$('clear').disabled=!products.length}
  function reset(){editing=null;fill(defaults);text('save','상품 목록에 저장');text('formStatus','예시값으로 복원했습니다.')}
- $('form').addEventListener('input',renderResult);$('form').addEventListener('submit',e=>{e.preventDefault();const x=read();if(!valid(x)||!$('form').checkValidity()){text('formStatus','입력값을 확인해 주세요.');return}if(editing){products=products.map(y=>y.id===editing?{...x,id:editing}:y)}else{if(products.length>=500){text('formStatus','최대 500개까지 저장할 수 있습니다.');return}products.push({...x,id:Date.now().toString(36)+Math.random().toString(36).slice(2)})}editing=null;text('save','상품 목록에 저장');const saved=persist();drawList();text('formStatus',saved?'상품이 저장되었습니다.':'현재 화면에 추가했지만 브라우저 저장에 실패했습니다. CSV를 내려받으세요.');});
+ $('form').addEventListener('input',renderResult);
+let analysisRecorded=false;
+function recordAnalysis(){if(!analysisRecorded&&analyticsAllowed&&analyticsLoaded&&valid(read())&&$('form').checkValidity()){track('profit_analysis');analysisRecorded=true}}
+$('form').addEventListener('change',e=>{if(e.target.id!=='product')recordAnalysis()});
+$('form').addEventListener('submit',e=>{e.preventDefault();const x=read();if(!valid(x)||!$('form').checkValidity()){text('formStatus','입력값을 확인해 주세요.');return}if(editing){products=products.map(y=>y.id===editing?{...x,id:editing}:y)}else{if(products.length>=500){text('formStatus','최대 500개까지 저장할 수 있습니다.');return}products.push({...x,id:Date.now().toString(36)+Math.random().toString(36).slice(2)})}recordAnalysis();track('product_save');editing=null;text('save','상품 목록에 저장');const saved=persist();drawList();text('formStatus',saved?'상품이 저장되었습니다.':'현재 화면에 추가했지만 브라우저 저장에 실패했습니다. CSV를 내려받으세요.');});
  $('reset').onclick=reset;$('clear').onclick=()=>{if(!confirm('저장한 모든 상품을 삭제하시겠습니까?'))return;products=[];if(editing)reset();const saved=persist();drawList();text('listStatus',saved?'저장 목록을 삭제했습니다.':'브라우저 저장 실패: 새로고침 후 복원될 수 있습니다.')};
  function csvCell(v){let s=String(v??'');if(typeof v==='string'&&/^[\s]*[=+@-]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}
  function toCSV(items){const cols=['상품명','판매가','판매자 할인','고객 배송비','월 판매량','플랫폼 수수료율(%)','결제 수수료율(%)','배송비 수수료 포함','상품 원가','실제 배송비','포장비','광고비','기타 비용','월 고정비','상품당 예상 공헌이익','공헌이익률(%)','월 예상 매출','월 예상 비용','월 예상 이익','손익분기 판매가','월 손익분기 판매량'];const rows=items.map(x=>{const r=calculate(x);return [x.product,x.price,x.discount,x.shippingIncome,x.units,x.feeRate,x.paymentRate,x.feeShipping?'예':'아니오',x.cost,x.shipCost,x.pack,x.ads,x.other,x.fixed,Math.round(r.profit),Number.isFinite(r.margin)?r.margin.toFixed(2):'',Math.round(r.monthRevenue),Math.round(r.monthCost),Math.round(r.monthProfit),r.priceAtZero??'',r.breakUnits??'']});return '\ufeff'+[cols,...rows].map(row=>row.map(csvCell).join(',')).join('\r\n')}
- $('export').onclick=()=>{const a=document.createElement('a'),url=URL.createObjectURL(new Blob([toCSV(products)],{type:'text/csv;charset=utf-8'}));a.href=url;a.download='margin-note-products.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);text('listStatus','CSV 다운로드를 시작했습니다.')};
+ $('export').onclick=()=>{const a=document.createElement('a'),url=URL.createObjectURL(new Blob([toCSV(products)],{type:'text/csv;charset=utf-8'}));a.href=url;a.download='margin-note-products.csv';document.body.append(a);a.click();a.remove();track('csv_download');setTimeout(()=>URL.revokeObjectURL(url),30000);text('listStatus','CSV 다운로드를 시작했습니다.')};
  renderResult();drawList();
 </script>
 </body></html>
