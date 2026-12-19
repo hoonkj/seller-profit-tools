@@ -32,6 +32,7 @@ const $=id=>document.getElementById(id), codes=['USD','EUR','GBP','CAD','AUD','K
 let lang='ko',currency='USD',products=[],editing=null;
 const storeGet=k=>{try{return localStorage.getItem(k)}catch{return null}},storeSet=(k,v)=>{try{localStorage.setItem(k,v);return true}catch{return false}};
 if(['en','ko'].includes(storeGet('margin_pro_lang')))lang=storeGet('margin_pro_lang'); if(codes.includes(storeGet('margin_pro_currency')))currency=storeGet('margin_pro_currency');
+const requestedLanguage=new URLSearchParams(window.location.search).get('lang');if(['ko','en'].includes(requestedLanguage)){lang=requestedLanguage;storeSet('margin_pro_lang',lang);}
 const t=k=>I[k]?.[lang==='ko'?1:0]??k;
 const precision=()=>['KRW','JPY'].includes(currency)?1:100, rounded=n=>Math.round(n*precision())/precision(), ceilMoney=n=>Math.ceil(n*precision()-1e-7)/precision(), floorMoney=n=>Math.floor(n*precision()+1e-7)/precision();
 const finite=n=>typeof n==='number'&&Number.isFinite(n), money=n=>finite(n)?new Intl.NumberFormat(lang==='ko'?'ko-KR':'en-US',{style:'currency',currency,currencyDisplay:'code'}).format(n):'—', percent=n=>finite(n)?n.toFixed(1)+'%':'—', qty=n=>finite(n)?n.toLocaleString(lang==='ko'?'ko-KR':'en-US')+t('unitsSuffix'):'—', ratio=n=>finite(n)?n.toFixed(2)+'×':'—';

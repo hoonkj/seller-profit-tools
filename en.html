@@ -8,9 +8,17 @@
 .analytics-banner{max-width:1120px;margin:12px auto 18px;padding:14px 16px;background:#fff;border:1px solid #bdcddd;border-radius:12px;color:var(--ink);font-size:13px}.analytics-banner p{margin:3px 0 10px}.analytics-banner[hidden]{display:none}.analytics-banner .consent-actions{display:flex;gap:8px;flex-wrap:wrap}.privacy-link{background:none;border:none;color:#185eaa;text-decoration:underline;font-size:13px;padding:2px 7px;font-weight:600}
 
 .headrow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.headrow nav{display:flex;gap:6px;align-items:center}.headrow nav a,.headrow nav span{border:1px solid #83b1a5;border-radius:7px;color:white;text-decoration:none;font-size:13px;padding:5px 9px}.headrow nav span{background:#fff;color:var(--navy);font-weight:700}.currency-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 18px;padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:#fff}.currency-row label{margin:0;white-space:nowrap}.currency-row select{font:inherit;color:var(--ink);padding:6px 10px;border:1px solid #b8c9c8;border-radius:7px;background:white}.currency-row .hint{margin:0;flex:1;min-width:180px}
+
+.pro-trial{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#e9f4ef;border:1px solid #b7d7ca;border-radius:12px;padding:16px 18px;margin:0 0 18px}
+.pro-trial-copy{flex:1;min-width:200px}
+.pro-trial h2{margin:0 0 3px;font-size:17px;color:var(--navy)}
+.pro-trial p{margin:0;color:#425c54;font-size:13px;line-height:1.5}
+.pro-trial a{display:inline-flex;align-items:center;justify-content:center;background:#126f60;color:white;padding:10px 15px;border-radius:8px;text-decoration:none;font-size:14px;font-weight:700}
+.pro-trial a:hover{background:#0b574b}.pro-trial a:focus-visible{outline:3px solid #518e7b;outline-offset:3px}
+@media(max-width:520px){.pro-trial a{width:100%}}
 </style></head>
 <body><header><div><div class="headrow"><div class="brand">Margin Note</div><nav aria-label="Language"><a href="./" lang="ko">한국어</a><span aria-current="page">English</span></nav></div><h1>E-commerce Profit & Margin Calculator</h1><p>Calculate product margins, estimate monthly profit and find your break-even selling price.</p></div></header>
-<main><section id="analyticsBanner" class="analytics-banner" hidden aria-labelledby="analyticsTitle">
+<main><section class="pro-trial" aria-label="Margin Note PRO free trial"><div class="pro-trial-copy"><h2>Try Margin Note PRO for free</h2><p>Explore target-margin pricing, advertising and discount limits, price scenarios, and product comparison. No signup or payment required.</p></div><a href="./pro.html?lang=en">Try PRO for free</a></section><section id="analyticsBanner" class="analytics-banner" hidden aria-labelledby="analyticsTitle">
 <strong id="analyticsTitle">Optional usage analytics</strong>
 <p>If you agree, Google Analytics may use cookies and similar technologies to measure visits, profit analysis, product saves and CSV download requests. Product names, revenue, costs and other financial inputs are not included in analytics events. All features work if you decline. You can change your choice in Analytics settings at the bottom of the page. <a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></p>
 <div class="consent-actions"><button id="analyticsAccept" type="button" class="primary">Allow analytics</button><button id="analyticsReject" type="button">Decline analytics</button></div>

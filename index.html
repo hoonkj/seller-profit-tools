@@ -9,9 +9,17 @@
 .analytics-banner{max-width:1120px;margin:12px auto 18px;padding:14px 16px;background:#fff;border:1px solid #bdcddd;border-radius:12px;color:var(--ink);font-size:13px}.analytics-banner p{margin:3px 0 10px}.analytics-banner[hidden]{display:none}.analytics-banner .consent-actions{display:flex;gap:8px;flex-wrap:wrap}.privacy-link{background:none;border:none;color:#185eaa;text-decoration:underline;font-size:13px;padding:2px 7px;font-weight:600}
 
 .headrow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.headrow nav{display:flex;gap:6px;align-items:center}.headrow nav a,.headrow nav span{border:1px solid #83b1a5;border-radius:7px;color:white;text-decoration:none;font-size:13px;padding:5px 9px}.headrow nav span{background:#fff;color:var(--navy);font-weight:700}.headrow nav a:focus-visible{outline:3px solid #a1d8c5;outline-offset:2px}
+
+.pro-trial{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#e9f4ef;border:1px solid #b7d7ca;border-radius:12px;padding:16px 18px;margin:0 0 18px}
+.pro-trial-copy{flex:1;min-width:200px}
+.pro-trial h2{margin:0 0 3px;font-size:17px;color:var(--navy)}
+.pro-trial p{margin:0;color:#425c54;font-size:13px;line-height:1.5}
+.pro-trial a{display:inline-flex;align-items:center;justify-content:center;background:#126f60;color:white;padding:10px 15px;border-radius:8px;text-decoration:none;font-size:14px;font-weight:700}
+.pro-trial a:hover{background:#0b574b}.pro-trial a:focus-visible{outline:3px solid #518e7b;outline-offset:3px}
+@media(max-width:520px){.pro-trial a{width:100%}}
 </style></head>
 <body><header><div><div class="headrow"><div class="brand">마진노트</div><nav aria-label="언어 선택"><span aria-current="page">한국어</span><a href="./en.html" lang="en">English</a></nav></div><h1>온라인 쇼핑몰 순이익 분석기</h1><p>상품별 판매 마진과 월 예상 이익을 계산하고, 손익분기 판매가를 확인하세요.</p></div></header>
-<main><section id="analyticsBanner" class="analytics-banner" hidden aria-labelledby="analyticsTitle">
+<main><section class="pro-trial" aria-label="마진노트 PRO 무료 시험판"><div class="pro-trial-copy"><h2>마진노트 PRO 무료 시험판</h2><p>목표 마진율 역산, 광고비·할인 분석, 가격 시나리오와 상품별 비교를 이용해 보세요. 회원가입·결제 없이 무료로 체험할 수 있습니다.</p></div><a href="./pro.html?lang=ko">PRO 무료 체험</a></section><section id="analyticsBanner" class="analytics-banner" hidden aria-labelledby="analyticsTitle">
 <strong id="analyticsTitle">선택적 방문자 분석</strong>
 <p>동의하시면 Google Analytics가 방문·이용 통계(접속 정보, 손익 분석 이용, 상품 저장, CSV 다운로드 요청)를 분석하기 위해 쿠키 및 유사 기술을 사용할 수 있습니다. 상품명, 매출액, 원가 등 입력한 상품 및 손익 정보는 분석 이벤트로 전송하지 않습니다. 거부해도 모든 편집 기능을 이용할 수 있습니다. 선택은 페이지 하단의 방문자 분석 설정에서 변경할 수 있습니다. <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></p>
 <div class="consent-actions"><button id="analyticsAccept" type="button" class="primary">분석 허용</button><button id="analyticsReject" type="button">분석 거부</button></div>
